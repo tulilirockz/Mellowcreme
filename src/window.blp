@@ -1,0 +1,91 @@
+using Gtk 4.0;
+using Adw 1;
+
+menu primary_menu {
+  item {
+    label: "About Mellowcreme";
+    action: "app.about";
+  }
+
+  item {
+    label: "Keyboard Shortcuts";
+    action: "win.show-help-overlay";
+  }
+
+  item {
+    label: "Preferences";
+    action: "app.preferences";
+  }
+}
+
+template $MellowcremeWindow: Adw.ApplicationWindow {
+  default-width: 500;
+  default-height: 600;
+
+  Adw.ToolbarView {
+    [top]
+    Adw.HeaderBar {
+      [end]
+      Gtk.MenuButton {
+        menu-model: primary_menu;
+        icon-name: "open-menu-symbolic";
+      }
+    }
+
+    content: Gtk.ScrolledWindow {
+      Gtk.Viewport {
+        Gtk.Box {
+          orientation: vertical;
+          spacing: 30;
+          halign: center;
+          valign: center;
+
+          Adw.Clamp {
+            Gtk.Box {
+              spacing: 30;
+              orientation: vertical;
+
+              Gtk.Image {
+                icon-name: "io.github.tulilirockz.Mellowcreme";
+                pixel-size: 100;
+              }
+
+              Gtk.Label {
+                styles [
+                  "title-2",
+                  "text-wrap",
+                ]
+
+                label: "Welcome to (Image)!";
+              }
+            }
+          }
+
+          Gtk.Box {
+            orientation: horizontal;
+            halign: center;
+            spacing: 20;
+            homogeneous: true;
+
+            Gtk.Button {
+              styles [
+                "pill",
+              ]
+
+              label: _("Try");
+            }
+
+            Gtk.Button {
+              styles [
+                "suggested-action",
+                "pill",
+              ]
+
+              label: _("Install");
+            }
+          }
+        }
+      }
+    };
+  }
+}

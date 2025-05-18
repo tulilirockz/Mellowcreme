@@ -1,0 +1,6 @@
+# List of source files containing translatable strings.
+# Please keep this file sorted alphabetically.
+data/io.github.tulilirockz.Mellowcreme.desktop.in
+data/io.github.tulilirockz.Mellowcreme.metainfo.xml.in
+data/io.github.tulilirockz.Mellowcreme.gschema.xml
+src/window.blp

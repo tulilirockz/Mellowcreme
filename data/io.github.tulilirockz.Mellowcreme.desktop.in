@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Mellowcreme
+Exec=mellowcreme
+Icon=io.github.tulilirockz.Mellowcreme
+Terminal=false
+Type=Application
+Categories=Utility;
+Keywords=GTK;
+StartupNotify=true
+DBusActivatable=true
